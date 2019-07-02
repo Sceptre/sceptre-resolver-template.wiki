@@ -8,6 +8,8 @@ How to use the resolver-template repo.
 
 - The package name of your resolver - will also be the repository name. For example, `aws-secrets-resolver` will be published on PyPi as `aws-secrets-resolver` and on GitHub as `https://github.com/sceptre/aws-secrets-resolver`.
 
+**IMPORTANT: Your RESOLVER_NAME needs to be unique in order to deploy to PyPi. We recommend you prefix with `sceptre-*`.**
+
 
 `RESOLVER_MODULE_NAME = 'resolver.resolver'`
 
