@@ -54,7 +54,8 @@ We have included a basic testing set up for you. You will need to unit test your
 
 # Releasing
 
-1. Update the CHANGELOG.md with what has changed (see the example in the CHANGELOG comments)
-2. In your virtualenv run `bumpversion --dry-run --verbose patch|minor|major`. You will see that the version number is updated, a commit is made for the version update and a new git tag is created.
-3. Push the commit with `git push`
-4. When the build for the above step is complete push the tag `git push origin vX.Y.Z` this will trigger a release build which will deploy to PyPi.
+1. Update the CHANGELOG.md with what has changed (see the example in the CHANGELOG comments).
+2. In your virtualenv run `bumpversion --dry-run --verbose patch|minor|major`. You will see that the version number will be updated, a commit is made for the version update and a new git tag will be created.
+3. If you are happy with the dry run then execute `bumpversion patch|minor|major`.
+4. Push the commit with `git push`.
+5. When the build for the above step is complete push the tag `git push origin vX.Y.Z` this will trigger a release build which will deploy to PyPi.
