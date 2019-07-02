@@ -1,6 +1,6 @@
 How to use the resolver-template repo.
 
-1. Clone the repo: https://github.com/Sceptre/resolver-template.git or git@github.com:Sceptre/resolver-template.git
+1. Select the "Use this template" option from GitHub, or clone.
 
 2. Edit `setup.py` constants
 
