@@ -48,3 +48,13 @@ How to use the resolver-template repo.
 
 3. In order to benefit from CICD - automatic code quality checking and deployment to PyPi we need to add your project to CircleCI. [Please raise an issue](https://github.com/Sceptre/sceptre-resolver-template/issues/new) and we will get your project added.
 
+# Testing
+
+We have included a basic testing set up for you. You will need to unit test your code so remember to update `tests/...`.
+
+# Releasing
+
+1. Update the CHANGELOG.md with what has changed (see the example in the CHANGELOG comments)
+2. In your virtualenv run `bumpversion --dry-run --verbose patch|minor|major`. You will see that the version number is updated, a commit is made for the version update and a new git tag is created.
+3. Push the commit with `git push`
+4. When the build for the above step is complete push the tag `git push origin vX.Y.Z` this will trigger a release build which will deploy to PyPi.
