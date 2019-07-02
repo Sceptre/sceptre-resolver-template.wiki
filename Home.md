@@ -2,4 +2,43 @@ How to use the resolver-template repo.
 
 1. Clone the repo: https://github.com/Sceptre/resolver-template.git or git@github.com:Sceptre/resolver-template.git
 
-2. Edit `setup.py`
+2. Edit `setup.py` constants
+
+`RESOLVER_NAME = 'resolver'`
+
+- The package name of your resolver - will also be the repository name. For example, `aws-secrets-resolver` will be published on PyPi as `aws-secrets-resolver` and on GitHub as `https://github.com/sceptre/aws-secrets-resolver`.
+
+
+`RESOLVER_MODULE_NAME = 'resolver.resolver'`
+
+- There is no real need to change this value unless you restructure the resolver module. If you don't know what you are doing leave this as it is.
+
+`RESOLVER_COMMAND_NAME = 'custom_resolver'`
+
+- This is what you will type to call your resolver in your Sceptre project and will start with an `!`. For example, our `aws-secrets-resolver` could have a command such as ``aws_secrets`. Words should be separated by an underscore. In our Sceptre stack we would then call `!aws_secrets` for our example resolver.
+
+
+`RESOLVER_CLASS = 'CustomResolver'`
+
+- The resolver template comes with a class `CustomResolver` in `resolver/resolver.py`. You can choose to name this what you like but you can also leave it as `CustomResolver`.
+
+
+
+`RESOLVER_DESCRIPTION = ''`
+
+- Here you should set a one line summary of your resolver.
+
+
+`RESOLVER_AUTHOR = 'Sceptre'`
+
+- You can change this value to your name. If there are multiple authors then use a single string with comma separated names. For example, `RESOLVER_AUTHOR = 'Joe Blogs, Jane Blogs' 
+
+
+`RESOLVER_AUTHOR_EMAIL = 'sceptre@cloudreach.com'`
+
+- You can leave this set to the default value. Alternatively, if you want to provide your email change this value.
+
+`RESOLVER_URL = 'https://github.com/sceptre/{}'.format(RESOLVER_NAME)`
+
+- By default your repository will be published on our GitHub org with the resolver name as the repo name. If this is going to be different then change this value.
+
