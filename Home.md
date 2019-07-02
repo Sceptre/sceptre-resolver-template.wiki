@@ -1,3 +1,5 @@
+# How to use
+
 How to use the resolver-template repo.
 
 1. Select the "Use this template" option from GitHub, or clone.
@@ -43,4 +45,6 @@ How to use the resolver-template repo.
 `RESOLVER_URL = 'https://github.com/sceptre/{}'.format(RESOLVER_NAME)`
 
 - By default your repository will be published on our GitHub org with the resolver name as the repo name. If this is going to be different then change this value.
+
+3. In order to benefit from CICD - automatic code quality checking and deployment to PyPi we need to add your project to CircleCI. [Please raise an issue](https://github.com/Sceptre/sceptre-resolver-template/issues/new) and we will get your project added.
 
